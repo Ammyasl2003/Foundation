@@ -55,7 +55,7 @@ Dussehra Ground, Sector 43-A Chandigarh            </h2>
       <div class="flex flex-wrap items-center justify-center bg-gray-50 p-6 rounded-lg">
         <div class="w-full md:w-96 p-4">
           <img
-            src="invite.png"
+            src="invit.jpg"
             alt="Blood Donation Camp"
             class="rounded-lg shadow-md w-full h-auto"
           />
