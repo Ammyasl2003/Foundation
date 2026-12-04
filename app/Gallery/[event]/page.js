@@ -1,8 +1,7 @@
 import fs from 'fs'
 import path from 'path'
 import Image from 'next/legacy/image'
-import styles from '../../style.module.css'
-
+import styles from '../style.module.css' 
 export default function EventGallery({ params }) {
   const { event } = params
 
